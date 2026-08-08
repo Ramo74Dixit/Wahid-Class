@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #937be2;
+            color: white;
+            padding: 20px;
+            margin: 20px;
+            letter-spacing: 1px;
+        }
+      
+    </style>
+
+</head>
+<body>
+    <form>
+        <label for="username">First Name:
+        <input  id="username" type="text" name="username" placeholder="First Name">
+        (max 30 characters a-z and A-Z)
+        </label>
+        <br>
+        <label for="lastname">Last Name:
+        <input  id="lastname" type="text" name="lastname" placeholder="Last Name">
+        (max 30 characters a-z and A-Z)
+        </label>
+        <br>
+        <label for="birthdate">Birth Date:</label>
+        <input  id="birthdate" type="date" name="birthdate" placeholder="Birth Date">
+        <br>
+        <label for="email">Email:</label>
+        <input  id="email" type="email" name="email" placeholder="Email">
+        <br>
+        <label for="phone">MOBILE NUMBER:
+        <input  id="phone" type="number" name="phone" placeholder="Phone">
+        (10 digit number)
+        </label>
+        <br>
+        <label for="gender">Gender:</label>
+        
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="option2">
+        <br>
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="option3">
+        <br>
+        <label for="message">Address:</label>
+        <textarea id="message" name="message" placeholder="Address"></textarea>
+        <br>
+        <label for="address">City:
+        <input  id="address" type="text" name="address" placeholder="City">
+        (max 30 characters a-z and A-Z)
+        </label>
+        <br>
+        <label for="zip">Zip Code:
+        <input  id="zip" type="number" name="zip" placeholder="Zip Code">
+            (6 digit number)
+        </label>
+        <br>
+        <label for="state">State:
+        <input type="text" id="state" name="state" placeholder="State">
+        (max 30 characters a-z and A-Z)
+        </label>
+        <br
+        <label for="country">Country:</label>
+        <input type="text" id="country" name="country" placeholder="Country">
+        <br
+        <label for="hobbies">Hobbies:</label>
+        <input type="checkbox" id="drawing" name="hobbies" value="option1">
+        
+        <label for="drawing">Drawing</label>
+        <input type="checkbox" id="singing" name="hobbies" value="option1">
+        
+        <label for="singing">Singing</label>
+        <input type="checkbox" id="dancing" name="hobbies" value="option2">
+        <br>
+        <label for="dancing">Dancing</label>
+        <input type="checkbox" id="sketching" name="hobbies" value="option1">
+        
+        <label for="sketching">Sketching</label>
+        <input type="checkbox" id="other" name="hobbies" value="option2">
+        
+        <label for="other">Other</label>
+        <input type="text" id="other_hobby" name="other_hobby" placeholder="Other">
+        <br>
+
+        <label for="education">Qualification:</label>
+        <table id="education">
+            <thead
+            <tr>
+                <th colspan="2">SI.NO Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passing</th>
+
+            </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Class X</td>
+                    <td><input type="text" name="text"></td>
+                    <td><input type="text" name="percentage"></td>
+                    <td><input type="text" name="year_of_passing"></td>
+                </tr>
+                <tr>
+                     <td>2</td>
+                    <td>Class XII</td>
+                    <td><input type="text" name="text"></td>
+                    <td><input type="text" name="percentage"></td>
+                    <td><input type="text" name="year_of_passing"></td>
+                </tr>
+                <tr>
+                     <td>3</td>
+                    <td>Graduation</td>
+                    <td><input type="text" name="text"></td>
+                    <td><input type="text" name="percentage"></td>
+                    <td><input type="text" name="year_of_passing"></td>
+                </tr>
+                <tr>
+                     <td>4</td>
+                    <td>Masters</td>
+                    <td><input type="text" name="text"></td>
+                    <td><input type="text" name="percentage"></td>
+                    <td><input type="text" name="year_of_passing"></td>
+                </tr>
+            </tbody>
+            <tfoot>
+        <tr>
+            <td colspan="2"></td>
+            <td>(10 char max)</td>
+            <td>(Upto 2 Decimal)</td>
+            <td></td>
+        </tr>
+    </tfoot>
+         </table>
+
+         <br>
+         <input type="radio" value="bca" name="course"> BCA
+         <input type="radio" value="b.com" name="course"> B.Com
+         <input type="radio" value="b.sc" name="course"> B.Sc
+         <input type="radio" value="b.a" name="course"> B.A
+            <br>
+         <input type="submit" value="Submit">
+         <input type="reset" value="Reset">
+
+    </form>
+</body>
+</html>

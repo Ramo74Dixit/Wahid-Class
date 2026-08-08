@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+           h1{
+            font-family:'Times New Roman', Times, serif;
+            font-size: 20px;
+           }
+           a{
+            text-decoration: none;
+           }
+           a:hover{
+            color: red;
+           }
+           a:visited{
+            color:green;
+           }
+           a:active{
+            color:greenyellow;
+           }
+           p{
+            font-weight:bold;
+            font-style:inherit;
+            text-align:justify;
+            text-decoration:underline;
+            text-transform:capitalize ;
+            text-indent: 50px;
+            letter-spacing: 5px;
+            word-spacing: 10px;
+            line-height: 40px;
+            text-shadow: 2px 2px 5px green;
+           }
+           li{
+            /* list-style-type:; */
+            list-style-position: inside;
+            list-style-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAnwMBEQACEQEDEQH/xAAbAAEAAgMBAQAAAAAAAAAAAAAABAYCBQcDAf/EADsQAAEDAgEJBgMIAQUBAAAAAAEAAgMEEQUGEhQhIjFBUXETMmGRobFSctEjM0JDYoHB4VNjgtLw8RX/xAAaAQEAAgMBAAAAAAAAAAAAAAAAAgQBAwUG/8QAMBEAAgIBBAAEBQMDBQAAAAAAAAECAxEEEiExBRNBURUiYXGhUpGxFIHRMkLB4fD/2gAMAwEAAhEDEQA/AO4oAgCAIAgCAIAgCAj11SykpXzv1hg3c+QWq6xVQc36EoxcnhHsxwc0OGsEXU4SUoqS9SLWODJSAQBAEAQBAEAQBAEAQBAEAQBAEAQBAVjLKstolE063yCR48AdXr7Lj+K2/Kq/7lvSw5cjdYZLnw5hOth9Fnwi/fRs9Y/wa9RDbLJNXXNAQBAEAQBAEAQBAEAQBAEAQBAEAQHwkIDnOL1em4w6YG7O0DWfKDq+v7ryuqt822UvT0+yOpVDbWkWzD5ezqW33P2Stfhd/lahJ9S4/wAGq+O6H2N2vXFAIAgCAIAgCAIAgCAIAgCAIAgCAIDW4/V6JhkrgbPeMxvUqnrrfKol7vj9zbTDdNHPh9/H84915n0Z1GW52oXG/eFSTaeUQxk39JKJ4GSD8Q19V7jTXK6qM16nLnHbJo9lvIhAEAQBAEAQBAEAQBAEAQBAEAQFSytqe0qmU7Tsxi56n+vdef8AFbt1qrXS/ll/SwxFyKz+fH8491zfRlotz+4VRIk3Ap9csDju2m/yvReDX8Sqf3X/ACUtTDqRuF3iqEAQBAEAQBAEAQBAEAQBAEAQHnNI2KJ0jzZrQSVGc1CLk/Qyll4Rz+tldPM+V52nuJXjpWOybm+2deMVGOCB+fH8491n0Zktz+4VRRA8YJ9Gq45b2aDtdFc0d3k3Rn/7BC2O6LRam6xcL2a6OYfVkBAEAQBAEAQHhUVUFMG6RMyMONml7rXPJa7LY1rMnhGUm+EDVQ/5Aq/9fpv1ol5c/Y+aXD8foVj4hp/1GfKn7DS4fjPkU+Iaf9X4Y8qfsNLi+I+SfENP7/geVIaXFzPksfEKff8ABnypHzS4/wBXkn9fT9R5UiDjdQX0D2xg2JGceQVPX6tWUOMPXv7G2ivE8sp864aOgQ/z4/nHutnozBbn9wqiiBBn4rZEFhw2qIoYRO1weG2/bgvTaXXRjTFTTyihOp7ngk6XH+ryW/4hT9SPkyGlxc3eSfEaPd/sPJkfdLh+I+Sz8R0/v+GY8qY0uH4j5FPiOn/V+GPKn7DTIP8AJ6FZ+Iab9Y8qfsDWU4aS6VoA3k6rLP8AX6Z9TQ8ufsZU1TDUxiSnkbIwmwc03BVmFkZx3ReUQaaeGKqmhq6d8FTGyWKQWex7bhw6KTSawzCeOjnmP4HjOTRdV4DVzy4eNp0Dj2hh/Y72+O8cea5Gq0KXzJZRdquUuJdkTDsu37IxCjDub6c2v/tP1XNdC/2s3OLLNh+UOFV9hDVsa87o5dhx89617GiLTRtQFnBHJkAppAyAWxIi2fS0OFnC44hTSMZKvjFGaWawH2btbD/Co2V+XL6FquW5Go/Pj+ce6x6MmW5/cKokDGkpu3lznDYafMq5pqt73Po1zljg2ZCvtGkxIUGiWT4VBoyYOLWglxAHMqDBAqcWpIB3zIeUYv67lBolg1FZj9Q7Zp42xg7ido/RFFPszg2GD5PVFcW1WNySvZvbTvNr/MOHRdjSeH5+ez9v8ley/HES3MY1jQ1gDWgWAAsAuwlhYKpksg+EAoCiZW5DMqc+twZojn1ufT7myHm3kfRc/UaTd80OyzVfjiRzx0b43OjlYWPabOa4WIPiFy2sPDLuTY4fi1fQkaLVSNb8BN2+RUWg4plkoMtJW2bXUrXj44jY+R+qwQdfsWKgygwytsI6kMefwSjNP0Uk0anCS7NsLajwK2JEDwrqRtZTOid1a7keazKtTjhmYy2vJSJ4XwVoikFnskAd5rnSi45TLaaayW1rDK4Mbx3nkqlVbsntRGUtqybBkbY2BjRYBdyNagtq9CrnLyz6bAXOoc1F8dghz10Ef4s48mqvO6C6eTYoyNdPikrhaJoZ4nWVXd7fSJqBq6iWWY3lkc/qVHLZLCI7IZJ5WxRML3uNmtHFbK4ym9sVlmG0lllswPJ6KiLZ6oCSo3gb2s6ePiu9pNAqvmnzL+CnZc5cLo366RoCAIAgBQFdyoyVpccYZW2grQLNmA73g4cR6hVb9NG3npm6u5w+xy+vw+qwyqdTV0RjlHk4cweIXGshKt7Zdl+E1JZR5tWomezVhmSfQ4jW0NtEqZI2/CDdvkdSKcl0yLhGXaLFQ5XTMsKynbIPijOafL/xbI347Rqlp89M9cTqKDF+ynpJM2rjIvG8WLm+HC4Ub3CyOU+TEFOHD6LBFJHA08ZDvtwVem2nTx55kRkpTf0MJat5BzAB7qE9fOX+lYJKlLsgzOc83e4nqVWdkp8yZsUUiNIERlkd4UkYPtLQzV03Zwt+Zx3NHirWn0875bYL/ohOaguS2YXhcGHx2jGdIRtSEaz9AvSabSQojx37lGdjn2T1bNYQBAEAQBALXQEDGMIo8XpDBWR5w3seO8w8wVqtpjbHEicJuDyjl+O5P1eCT2mHaU7j9nO0aj4HkVw79POl89HQqtVi+pAhY6R2bGxznHcGi5VaRuNxR4DXT2LmCFv+qf4Gv2WiV8ENxuqXJ6mjsZ3uldy7o+qry1DfRjIxOSKmhdS0rGsuNvMFtXJK1KT3MwkTcmMSZiNNotTZ1RCN53vbz6rrQULo4mssr2xcHldG3kpGnuOI8Cq9nh8HzB4MK1+pDmpZW/hzh+nWqk9LbD0z9jarIshSN5rV12TZ70GGSVrs43ZCN7ufRdHR6Ceoe58RNFlqh9yy09NDTRCKBgYwcAvTV1QqjtgsIoyk5PLPVbDAQBAEAQBAEAQBARMUbE+gnE8bJIyw3a8XBVfVzUKJSfomTrzuWCsUsUNOzNgiZG3k1tl4uTb7Z1CU16g0YPGvq20sBcdbzqYOZWYQ3PAK295fnuebudckq4lgmQaWplpKiOogdmvYbhb02nlGZRUlhnRcNr4sSpGVMOoO1ObfuniFbU8rJRcdrwySsORg85GRv+8Y13ULXJRbzJZM5a6NpHYMGaLC2oDgvRwxtWCo+zJSMBAEAQBAEAQBAEAQGpyjm7OjbGN8jrfsP+hcrxezbSo+7LGmXz5K+x681gunqZWxsL3mzWi5KjtyZK/WVbqqYvcdkamjkFZjHasEjxLtk9FL1BrC/UtpM2WTuMHC637UnRpbCQcuTlsi8GqyG5HQw8OaHAgg6wRxCk2VT4SotksGwpHZ0DeY1Lu6Ke+lfQqWLEj2VsgEAQBAEAQBAEAQHw7kBVMp6jOxBkQ3RsHmf6svO+Kz3XKPsi7p18uTWMeuS0WDX4nW57uwYQWN73iVtrhjlmUQQ5bMEjInZPRYBqXOW8kYOcsoFvyMxrPaMMqX7bReBxO8fD9P6RmiyGOS2ErW2ayXh79b2HqF0/C7OZQ/uaL10ycuyVwgCAIAgCAIAgCA+HcgOd19VpNfUTXuHSHN6cPReR1E3ZbKR0YR2xSIdXVdjHmtO27d4DmtcI5NiNYCtuCRm03tYEkmwAQFnwbJWapAlxHOhiO6Md93Xl7roabw+U/ms4X5K1upS4ianKLJGsw0Ono86qpRrNhts6gb+oUr9FKvmPKJ1alT4lwyqudfcVULLMWTPikZJG4texwc1w3gjcs4Ivk6bk7jDMXoBLqE7NmZo4HmPAqtYnFmlrDNzSPzahvjqW7Q2bNRH6mq2OYM2y9QUggCAIAgCAIAgCAg43VaHhNVOO82MhvU6h6laNTZsplL6E647pJHNDMI4y5x3eq8tg6JAfK6V5e43J5cFsxgkifhOF1mKy9nSR3aDZ8jtTWdT/C3U0TueIohOyMOy/YJk5SYWBIR21TxlcN3QcF2tPo4U89spWXSn9jdq4aQgKrlJkZSYoHz0ebS1Z15wGw8+I/keqpX6ONnMeGb675Q4fKOY4thtbhFTo9fA6J/4Tva8cweK5k651vEkXoTjNZQwTF5MIxBlSy5Z3ZWA2zm/XiFqlXvWDLWTqtNUx1EMdRTvD43gOa4cQua3KEvqjXjKwWCN2exrhxF17SuanFSXqc5rDwZqZgIAgCAIAgCAICq5fVfZUEFMDYzS3PRo+pC5viU8VqPub9Ovmyc/kkfPI2OMOcb2DWi5J8BxXHUS6WzAMjJJc2fFyY494gado/MeHQLpUeHt/Nb+xWs1HpEvNPTxU0LYaeNscTBZrGiwC60YqKxHoqtt8s9VIwEAQBARMRw6kxKmdTV0LZoncHDceY5HxUZwjNYkjMZOLyjmGVGQdXh+fU4Tn1dMNZiteVn/IdNfuubbpHDmHKLteoUuJEXIXH9Eqf/AJlW60EzvsnO/Lfy6H36rk6mncty7RuaOtYe/OpwOLTYrs+F2b9Ol7cFC5YmSl0TUEAQBAEAQBAEBRspcOrsfyhNPSMzYKeMMfM+4a0nWbczu3Llamqd92I9Is1SjCOWb/AsnKHB2h0TO0qLbU7xtdByCuUaWFS45fuap2ymblWTWfUAQBAEAQBAEBVMqsh8Px3PqIQKOut99G3U8/rHHrvVe3Txs56ZurulDjtHtkjLiMDX4djcebWwt1StN2VDRueDxPPj5qpo6Jae2UGuHz/czc1JKSLKumaAgCAIAgCAIAgMQLOQGSAIAgCAIAgCAIAgCAwaNaAzQBAEAQH/2Q==);
+           }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>home</li>
+        <li>About</li>
+    </ul>
+    <a href="https://google.com">Go to Google</a>
+     <h1>this is heading</h1>
+     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis nam commodi ipsa laboriosam a dicta fugiat fuga minus, architecto sequi itaque laudantium doloremque quod dolore voluptatibus amet facilis dignissimos. Nam id consequatur amet, doloribus adipisci quae error delectus est sed rem laboriosam aut porro exercitationem earum optio culpa repellat tempore vel ex quos! Voluptates dolorem aliquam maxime quis doloribus quidem ea voluptatem nam est eius, ex libero delectus officia vero porro tempora ratione voluptatum sint numquam quibusdam! Magni fuga ipsam magnam temporibus ab enim fugit alias velit ad corrupti ducimus, numquam nisi, labore suscipit! Harum ab nostrum dolores nisi cumque corrupti, quia molestias, odio cupiditate temporibus sunt impedit totam autem a corporis nulla consequatur exercitationem veniam est delectus, placeat distinctio praesentium! Debitis, vel? Autem nam delectus voluptate sunt? Est, vitae? Natus ipsam officiis nisi. Et nisi vel commodi odio eum eveniet cupiditate voluptatibus beatae atque ipsam veniam adipisci asperiores, nam enim alias numquam doloribus eos. Reprehenderit atque reiciendis, a tempora facere, magni ipsam nobis corporis adipisci molestiae est vitae autem, corrupti officiis nam voluptatum quis! Voluptatibus accusantium, natus in at vero architecto saepe iusto officiis dolores sequi unde soluta. Autem eligendi excepturi quidem, inventore itaque ducimus consequatur exercitationem voluptate illo aspernatur perspiciatis unde ab suscipit, tempore culpa? Incidunt expedita nesciunt dolorem in corrupti non sint nobis, officiis odit modi iusto voluptate reprehenderit consequuntur voluptatum similique explicabo velit sunt! Nisi quibusdam suscipit maxime deleniti quasi saepe voluptas sed asperiores illum, possimus quaerat aliquam vitae eaque? Accusamus libero possimus rerum illum. Beatae reprehenderit esse adipisci veritatis, tempore molestiae dolor dolore repudiandae exercitationem non, id qui vitae ab laudantium nostrum cum, corporis accusantium voluptas explicabo atque possimus sequi. Iure quis hic dolor ratione mollitia enim ut nemo voluptatibus impedit! Earum, necessitatibus sint blanditiis delectus rerum ducimus aspernatur laudantium, quod, quasi eos eveniet est.</p>
+
+     <img src="" alt="no image">
+     <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusamus distinctio voluptate deleniti aperiam, mollitia quos aut soluta quis dolores dolorem similique laborum quam. Tempora quae quibusdam molestias quis eveniet quia, quidem excepturi harum ea accusantium. Animi, modi delectus! Et velit animi, dolorem esse optio ad odio architecto alias delectus ab nemo, error quas blanditiis obcaecati voluptate. Error magni ab facilis.</p>
+     <h1>myfirst heading</h1>
+</body>
+</html>
