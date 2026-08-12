@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+            position: relative;
+            width: 300px;
+            padding: 30px;
+            background:gray;
+        }
+        .card::before{
+            content: "Popular";
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: red;
+            color: white;
+            padding: 5px 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Premium Plan</h2>
+        <p>Rs 999/month</p>
+    </div>
+</body>
+</html>
