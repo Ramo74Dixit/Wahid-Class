@@ -1,3 +1,4 @@
 {
-    "livePreview.defaultPreviewPath": "/Day8.html"
+    "livePreview.defaultPreviewPath": "/Day8.html",
+    "liveServer.settings.port": 5501
 }
