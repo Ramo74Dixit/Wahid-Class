@@ -123,7 +123,7 @@ my multiline comment */
 // Bigint 
 
 
-let num=999999999
+// let num=999999999
 
 // there will be a certain range in which we will store number 
 
@@ -137,10 +137,236 @@ let num=999999999
 
 // -> for creating unique values we'll use symbol 
 
-let id1=Symbol()
-let id2=Symbol()
+// let id1=Symbol()
+// let id2=Symbol()
 
-console.log(id1== id2)
+// console.log(id1== id2)
+
+// let a=3;
+// let b=3;
+
+// console.log(a+b);
+
+// a ,b -> operands 
+// + -operator 
+
+// arithmetic operators 
+// + - > addition 
+// - -> substraction 
+// * -> multiplication
+// / -> division
+// % -> modulus operator 
+// ** -> Power 
+
+// console.log(a+b) 
+
+// 20 
+
+// console.log(a-b)
+//-10
+
+// console.log(a*b)
+
+// 200
+
+// console.log(a/b)
+
+// 0.5 
+
+// console.log(a%b)
+
+// - modulus operator (%)-> when you are dividing a number with another number so in that cas if you want to return remainder then you will use modulus operator
+
+// 4 34/10 -> remainder will be 4 
+
+// 3^3 - > 3*3*3
+
+// console.log(a**b);
+
+// 27
 
 
+// console.log(78%5)
+
+console.log(15%4) 
+
+// 3
+
+console.log(27%5)
+
+// 2
+
+console.log(4**3)
+
+// -> 4*4*4 -> 64
+
+
+console.log(5**3)
+
+// 5*5*5-> 25*5 ->125
+
+
+// String+ Number 
+
+console.log("10"+5);
+
+// 105 -> here javascript concatenation will be applied 
+
+
+// assignment operators 
+
+
+// it's meant to assign some values to your operands 
+
+
+// = 
+
+// let a = 10 
+
+
+// += 
+
+// let a =10;
+
+// a+=5;
+// a=a+5;
+
+// console.log(a)
+
+// 15 
+
+// let a=10
+
+// a-=7
+
+// console.log(a);
+
+
+// comparision operators 
+
+// when you have to compare value b/w two operands then you will use comparision operator 
+
+// it will always return two type of values either true of fale
+
+// Greater than 
+
+console.log(10>5)
+
+// true 
+
+// Less than 
+
+console.log(10<11)
+
+// true 
+
+// Greater than equal to 
+
+
+console.log(10>=10)
+
+// true 
+
+// less than or equal to 
+
+console.log(10<=10)
+
+// true 
+
+// equality operator 
+
+console.log(10 == 4)
+// false 
+console.log(10 == "10")
+// true - javascript will convert this 10 (which is string) into a number
+
+// if i want a strict checking means there should be no conversion in that case we have to use ===
+
+console.log(10 === "10")
+// check type as well as value
+// false
+
+// Not Equal 
+
+console.log(10 != 20)
+
+// true
+
+console.log(10 !== "10")
+
+// true -> strict checking
+
+
+// Logical Operators in Js 
+
+
+// -> It will be used in conditions 
+
+// And -> if my both conditions will be true only in that case resultant o/p will be true 
+// symbol - &&
+console.log(false && false)
+
+// or operator - if any of one condition will be true in that case that will be true 
+// symbol- ||
+// if both conditions will be false only in that case it will be false otherwise in any other condition it will always be true
+// console.log(false || false)
+
+// Not operator 
+
+// it will just reverse the result 
+
+// console.log(!true)
+// false 
+
+// console.log(!false)
+
+// true
+
+// Increment Operator 
+
+// Post increment 
+// let x=5;
+// console.log(x++);
+// console.log(x);
+
+// 5
+// 6
+
+// Pre increment
+// console.log(++x);
+// console.log(x);
+// Decrement Operator 
+
+
+// let x=5;
+
+// x--;
+
+// console.log(x);
+
+// 4
+
+// let x=5;
+
+// console.log(x++);
+
+
+// console.log(x)
+
+// Operators Precedence 
+
+// console.log(10+5*2)
+
+// here also bodmas rule will be applied
+
+// console.log((10+5)*2)
+
+
+// let x=5;
+
+// console.log(++x + x++ + ++x)
+
+// 6+6+8 -> 20 
+
+// pre increment // post increment 
 

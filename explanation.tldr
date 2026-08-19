@@ -1123,6 +1123,186 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 568.1854127721971,
+			"y": 18105.528584669784,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:J4ssJB-3_4MWltGXcjsWG",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 760.1552734375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "arithmetic operators"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "assignment operators "
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "comparision operator"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "logical"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "unary"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "inc/dec"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "operator precedence"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "-- when we have to do any operation on single or more than"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "one variable i will use operators "
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "b1ADLf",
+			"typeName": "shape"
+		},
+		{
 			"x": 538.2108204256567,
 			"y": 10429.887112550206,
 			"rotation": 0,
@@ -1211,8 +1391,8 @@
 			"typeName": "shape"
 		},
 		{
-			"x": -353.61745699746314,
-			"y": -17746.189761827834,
+			"x": -421.3257885745061,
+			"y": -18142.601788582368,
 			"z": 1,
 			"meta": {},
 			"id": "camera:page:page",
@@ -2665,12 +2845,12 @@
 			"typeName": "shape"
 		},
 		{
-			"editingShapeId": "shape:TXVEWO0s2aJi0W0p_ho_C",
+			"editingShapeId": "shape:J4ssJB-3_4MWltGXcjsWG",
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:TXVEWO0s2aJi0W0p_ho_C"
+				"shape:J4ssJB-3_4MWltGXcjsWG"
 			],
-			"hoveredShapeId": "shape:TXVEWO0s2aJi0W0p_ho_C",
+			"hoveredShapeId": "shape:J4ssJB-3_4MWltGXcjsWG",
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
