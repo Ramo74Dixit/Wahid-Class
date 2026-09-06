@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Counter</h1>
+    <h3 id="count">0</h3>
+    <button id="increase">
+        +
+    </button>
+
+    <script>
+        function createCounter(){
+            let count=0;
+            return function(){
+                count++;
+                return count;
+            }
+        }
+
+        let counter=createCounter();
+        let button=document.getElementById("increase");
+        let display=document.getElementById("count");
+        button.addEventListener("click",function(){
+            display.innerText=counter();
+        })
+    </script>
+</body>
+</html>

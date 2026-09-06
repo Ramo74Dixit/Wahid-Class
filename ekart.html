@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TechNova - Modern Tech Store</title>
+
+</head>
+
+
+<body style="
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8fafc;
+    color: #111827;
+">
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header style="
+        height: 72px;
+        background: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 7%;
+        box-sizing: border-box;
+        border-bottom: 1px solid #e5e7eb;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    ">
+
+
+        <!-- LOGO -->
+
+        <div style="
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        ">
+
+            Tech
+            <span style="
+                color: #6366f1;
+            ">
+                Nova
+            </span>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav style="
+            display: flex;
+            gap: 30px;
+        ">
+
+            <a href="#home"
+               style="
+                    text-decoration: none;
+                    color: #111827;
+                    font-size: 15px;
+                    font-weight: 500;
+               ">
+                Home
+            </a>
+
+
+            <a href="#products"
+               style="
+                    text-decoration: none;
+                    color: #111827;
+                    font-size: 15px;
+                    font-weight: 500;
+               ">
+                Products
+            </a>
+
+
+            <a href="#categories"
+               style="
+                    text-decoration: none;
+                    color: #111827;
+                    font-size: 15px;
+                    font-weight: 500;
+               ">
+                Categories
+            </a>
+
+
+            <a href="#about"
+               style="
+                    text-decoration: none;
+                    color: #111827;
+                    font-size: 15px;
+                    font-weight: 500;
+               ">
+                About
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div style="
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        ">
+
+
+            <!-- Wishlist -->
+
+            <button id="wishlistBtn"
+                    style="
+                        width: 42px;
+                        height: 42px;
+                        border: none;
+                        border-radius: 10px;
+                        background: #f3f4f6;
+                        cursor: pointer;
+                        font-size: 18px;
+                    ">
+
+                ❤️
+
+            </button>
+
+
+            <!-- Cart -->
+
+            <button id="cartBtn"
+                    style="
+                        width: 42px;
+                        height: 42px;
+                        border: none;
+                        border-radius: 10px;
+                        background: #f3f4f6;
+                        cursor: pointer;
+                        font-size: 18px;
+                        position: relative;
+                    ">
+
+                🛒
+
+                <span id="cartCount"
+                      style="
+                        position: absolute;
+                        top: -5px;
+                        right: -5px;
+                        background: #6366f1;
+                        color: white;
+                        width: 19px;
+                        height: 19px;
+                        border-radius: 50%;
+                        font-size: 11px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                      ">
+                    0
+                </span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home"
+             style="
+                min-height: 520px;
+                display: flex;
+                align-items: center;
+                padding: 70px 7%;
+                box-sizing: border-box;
+
+                background:
+                linear-gradient(
+                    135deg,
+                    #eef2ff,
+                    #ffffff
+                );
+             ">
+
+
+        <div style="
+            max-width: 650px;
+        ">
+
+
+            <p style="
+                color: #6366f1;
+                font-size: 13px;
+                font-weight: 700;
+                letter-spacing: 2px;
+                margin-bottom: 18px;
+            ">
+
+                NEXT GENERATION TECHNOLOGY
+
+            </p>
+
+
+            <h1 style="
+                font-size: 62px;
+                line-height: 1.05;
+                margin: 0 0 25px 0;
+                letter-spacing: -2px;
+            ">
+
+                Upgrade Your
+                <br>
+
+                <span style="
+                    color: #6366f1;
+                ">
+                    Digital Life.
+                </span>
+
+            </h1>
+
+
+            <p style="
+                font-size: 18px;
+                line-height: 1.7;
+                color: #6b7280;
+                max-width: 580px;
+                margin-bottom: 30px;
+            ">
+
+                Discover premium laptops, smartphones,
+                headphones and accessories designed
+                for the next generation.
+
+            </p>
+
+
+            <a href="#products"
+               style="
+                    display: inline-block;
+                    background: #6366f1;
+                    color: white;
+                    padding: 15px 25px;
+                    border-radius: 10px;
+                    text-decoration: none;
+                    font-weight: 600;
+                    font-size: 15px;
+               ">
+
+                Shop Now →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section id="products"
+             style="
+                padding: 80px 7%;
+                box-sizing: border-box;
+             ">
+
+
+        <!-- SECTION HEADING -->
+
+        <div style="
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            margin-bottom: 35px;
+        ">
+
+
+            <div>
+
+                <p style="
+                    color: #6366f1;
+                    font-size: 12px;
+                    font-weight: 700;
+                    letter-spacing: 2px;
+                    margin: 0 0 8px 0;
+                ">
+
+                    OUR COLLECTION
+
+                </p>
+
+
+                <h2 style="
+                    font-size: 38px;
+                    margin: 0;
+                ">
+
+                    Explore Products
+
+                </h2>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+                style="
+                    width: 250px;
+                    padding: 13px 15px;
+                    border: 1px solid #d1d5db;
+                    border-radius: 8px;
+                    outline: none;
+                    font-size: 14px;
+                    box-sizing: border-box;
+                "
+            >
+
+        </div>
+
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <div id="categories"
+             style="
+                display: flex;
+                gap: 10px;
+                flex-wrap: wrap;
+                margin-bottom: 35px;
+             ">
+
+
+            <button
+                class="categoryBtn"
+                data-category="All"
+                style="
+                    padding: 10px 18px;
+                    border: 1px solid #6366f1;
+                    background: #6366f1;
+                    color: white;
+                    border-radius: 30px;
+                    cursor: pointer;
+                "
+            >
+                All
+            </button>
+
+
+            <button
+                class="categoryBtn"
+                data-category="Laptops"
+                style="
+                    padding: 10px 18px;
+                    border: 1px solid #d1d5db;
+                    background: white;
+                    color: #111827;
+                    border-radius: 30px;
+                    cursor: pointer;
+                "
+            >
+                Laptops
+            </button>
+
+
+            <button
+                class="categoryBtn"
+                data-category="Phones"
+                style="
+                    padding: 10px 18px;
+                    border: 1px solid #d1d5db;
+                    background: white;
+                    color: #111827;
+                    border-radius: 30px;
+                    cursor: pointer;
+                "
+            >
+                Phones
+            </button>
+
+
+            <button
+                class="categoryBtn"
+                data-category="Headphones"
+                style="
+                    padding: 10px 18px;
+                    border: 1px solid #d1d5db;
+                    background: white;
+                    color: #111827;
+                    border-radius: 30px;
+                    cursor: pointer;
+                "
+            >
+                Headphones
+            </button>
+
+
+            <button
+                class="categoryBtn"
+                data-category="Accessories"
+                style="
+                    padding: 10px 18px;
+                    border: 1px solid #d1d5db;
+                    background: white;
+                    color: #111827;
+                    border-radius: 30px;
+                    cursor: pointer;
+                "
+            >
+                Accessories
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= PRODUCT GRID ================= -->
+
+        <div id="productContainer"
+             style="
+                display: grid;
+                grid-template-columns:
+                    repeat(4, 1fr);
+                gap: 25px;
+             ">
+
+            <!-- Products will come from JavaScript -->
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="about"
+            style="
+                background: #111827;
+                color: white;
+                padding: 45px 7%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                box-sizing: border-box;
+            ">
+
+
+        <div style="
+            font-size: 25px;
+            font-weight: 800;
+        ">
+
+            Tech
+            <span style="
+                color: #818cf8;
+            ">
+                Nova
+            </span>
+
+        </div>
+
+
+        <p style="
+            margin: 0;
+            color: #9ca3af;
+            font-size: 14px;
+        ">
+
+            © 2026 TechNova. All rights reserved.
+
+        </p>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
